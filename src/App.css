@@ -1,0 +1,90 @@
+.cardContainer {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+
+.cart1 {
+  width: 300px;
+  height: 500px;
+  border: 1px solid;
+  list-style: none;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px yellow;
+  background-color: red;
+  color: white;
+}
+
+.cart1>img {
+  width: 300px;
+  height: 200px;
+  background-size: contain;
+  object-fit: contain;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.cart2 {
+  width: 300px;
+  height: 500px;
+  border: 1px solid;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px red;
+  background-color: blue;
+  color: white;
+}
+
+.cart2>img {
+  width: 300px;
+  height: 200px;
+  background-size: contain;
+  object-fit: contain;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.cart3 {
+  width: 300px;
+  height: 500px;
+  border: 1px solid;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px blue;
+  background-color: yellow;
+}
+
+.cart3>img {
+  width: 300px;
+  height: 200px;
+  background-size: contain;
+  object-fit: contain;
+  border-radius: 10px 10px 0px 0px;
+}
+
+
+
+
+ul>li {
+  list-style: none;
+}
+
+button {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 20px;
+  background-color: rgb(87, 234, 87);
+  box-shadow: 1px 1px 10px rgb(174, 174, 174);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-5px);
+  box-shadow: 1px 1px 10px white;
+  cursor: pointer;
+  color: white;
+  background-color: rgb(22, 183, 22);
+}
